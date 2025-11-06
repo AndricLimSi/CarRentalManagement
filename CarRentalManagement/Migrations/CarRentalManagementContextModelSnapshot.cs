@@ -41,6 +41,12 @@ namespace CarRentalManagement.Migrations
                     b.Property<bool>("EmailConfirmed")
                         .HasColumnType("bit");
 
+                    b.Property<string>("FirstName")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("LastName")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<bool>("LockoutEnabled")
                         .HasColumnType("bit");
 
@@ -85,6 +91,26 @@ namespace CarRentalManagement.Migrations
                         .HasFilter("[NormalizedUserName] IS NOT NULL");
 
                     b.ToTable("AspNetUsers", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = "3781efa7-66dc-47f0-860f-e506d04102e4",
+                            AccessFailedCount = 0,
+                            ConcurrencyStamp = "3bee2ed6-b969-43de-84a5-3cf8d02c9cb4",
+                            Email = "admin@localhost.com",
+                            EmailConfirmed = true,
+                            FirstName = "Admin",
+                            LastName = "User",
+                            LockoutEnabled = false,
+                            NormalizedEmail = "ADMIN@LOCALHOST.COM",
+                            NormalizedUserName = "ADMIN@LOCALHOST.COM",
+                            PasswordHash = "AQAAAAIAAYagAAAAEIY3F09yXM8gUKzmWUy6X38HUVFXUjwfxXCObfKw+qJ40DMYR+V4TRbs2SVw23ZdFw==",
+                            PhoneNumberConfirmed = false,
+                            SecurityStamp = "53c1043f-e36d-4dd7-ab28-c2e50bf52f74",
+                            TwoFactorEnabled = false,
+                            UserName = "admin@localhost.com"
+                        });
                 });
 
             modelBuilder.Entity("CarRentalManagement.Domain.Booking", b =>
@@ -156,8 +182,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 1,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(4580),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(4599),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(5954),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(5971),
                             Name = "Black",
                             UpdatedBy = "System"
                         },
@@ -165,8 +191,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 2,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(4603),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(4604),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(5976),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(5977),
                             Name = "Blue",
                             UpdatedBy = "System"
                         });
@@ -241,8 +267,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 1,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5032),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5033),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6402),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6403),
                             Name = "BMW",
                             UpdatedBy = "System"
                         },
@@ -250,8 +276,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 2,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5036),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5037),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6406),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6407),
                             Name = "Toyota",
                             UpdatedBy = "System"
                         });
@@ -289,8 +315,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 1,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5226),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5227),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6596),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6597),
                             Name = "i4",
                             UpdatedBy = "System"
                         },
@@ -298,8 +324,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 2,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5230),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5231),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6599),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6600),
                             Name = "X5",
                             UpdatedBy = "System"
                         },
@@ -307,8 +333,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 3,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5233),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5234),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6602),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6603),
                             Name = "Prius",
                             UpdatedBy = "System"
                         },
@@ -316,8 +342,8 @@ namespace CarRentalManagement.Migrations
                         {
                             Id = 4,
                             CreatedBy = "System",
-                            DataCreated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5236),
-                            DataUpdated = new DateTime(2025, 11, 6, 10, 31, 28, 951, DateTimeKind.Local).AddTicks(5237),
+                            DataCreated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6606),
+                            DataUpdated = new DateTime(2025, 11, 6, 11, 50, 38, 116, DateTimeKind.Local).AddTicks(6606),
                             Name = "C-HR",
                             UpdatedBy = "System"
                         });
@@ -388,6 +414,20 @@ namespace CarRentalManagement.Migrations
                         .HasFilter("[NormalizedName] IS NOT NULL");
 
                     b.ToTable("AspNetRoles", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = "ad2bcf0c-20db-474f-8407-5a6b159518ba",
+                            Name = "Administrator",
+                            NormalizedName = "ADMINISTRATOR"
+                        },
+                        new
+                        {
+                            Id = "bd2bcf0c-20db-474f-8407-5a6b159518bb",
+                            Name = "User",
+                            NormalizedName = "USER"
+                        });
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
@@ -475,6 +515,13 @@ namespace CarRentalManagement.Migrations
                     b.HasIndex("RoleId");
 
                     b.ToTable("AspNetUserRoles", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            UserId = "3781efa7-66dc-47f0-860f-e506d04102e4",
+                            RoleId = "ad2bcf0c-20db-474f-8407-5a6b159518ba"
+                        });
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<string>", b =>
